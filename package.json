@@ -3,7 +3,7 @@
   "main": "main.js",
   "version": "0.0.1",
   "dependencies": {
-    "immutable": "^3.8.1",
+    "immutable": "^5.1.5",
     "node-oojs": "^1.4.0",
     "react": "^15.4.2",
     "react-dom": "^15.4.2",
@@ -20,7 +20,7 @@
     "style-loader": "^0.14.1",
     "url-loader": "^0.5.8",
     "webpack": "^2.2.1",
-    "webpack-dev-server": "^2.4.2"
+    "webpack-dev-server": "^5.2.3"
   },
   "scripts": {
     "electron": ".\\electron\\electron.exe .",
